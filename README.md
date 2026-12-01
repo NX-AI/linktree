@@ -68,7 +68,7 @@ Entries with an `"hf": "NX-AI/TiRex"` (Hugging Face repo) or `"pypi": "tirex-ts"
 
 ## Citation counts
 
-Paper entries show their citation count (quote icon, `“ 768`) from [Semantic Scholar](https://www.semanticscholar.org), looked up by the arXiv ID in their `tag`. Counts appear at 5 or more (`MIN_CITATIONS` in `index.html`). They are refreshed monthly, on the 1st, by the same workflow (`update_stats.py --citations`); the weekly run keeps the last values. To refresh by hand, run `python3 scripts/update_stats.py --citations`, or start the workflow from the Actions tab with "Also refresh paper citation counts" ticked.
+Paper entries show their citation count (quote icon, `“ 768`) from [Semantic Scholar](https://www.semanticscholar.org), looked up by the arXiv ID in their `tag`. Counts appear from the first citation (`MIN_CITATIONS` in `index.html`). They are refreshed monthly, on the 1st, by the same workflow (`update_stats.py --citations`); the weekly run keeps the last values. To refresh by hand, run `python3 scripts/update_stats.py --citations`, or start the workflow from the Actions tab with "Also refresh paper citation counts" ticked.
 
 Counts always cover every version of a paper, so they don't understate it:
 

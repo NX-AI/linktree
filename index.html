@@ -994,7 +994,7 @@
 
   let stats = {};
   const MIN_SOCIAL = 100;   // only show stars / likes at or above this
-  const MIN_CITATIONS = 5;  // only show paper citation counts at or above this
+  const MIN_CITATIONS = 1;  // show a paper's citation count once it has any
   const QUOTE_SVG = `<svg class="entry-stat-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.6 18.6c-1-1.1-1.6-2.3-1.6-4.3 0-3.5 2.5-6.6 6-8.2l.9 1.4c-3.3 1.8-4 4.1-4.2 5.6.5-.3 1.2-.4 1.9-.3 1.8.2 3.2 1.7 3.2 3.5a3.5 3.5 0 0 1-3.5 3.5c-1.1 0-2.1-.5-2.7-1.2zm10 0c-1-1.1-1.6-2.3-1.6-4.3 0-3.5 2.5-6.6 6-8.2l.9 1.4c-3.3 1.8-4 4.1-4.2 5.6.5-.3 1.2-.4 1.9-.3 1.8.2 3.2 1.7 3.2 3.5a3.5 3.5 0 0 1-3.5 3.5c-1.1 0-2.1-.5-2.7-1.2z"/></svg>`;
 
   function formatCount(n){

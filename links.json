@@ -2,8 +2,18 @@
   { "model": "xlstm", "type": "paper", "icon": "paper", "title": "Architectures and KV Replay for Depth-Recurrent Language Models", "meta": "Licakova et al. · NeurIPS 2026 Workshop", "tag": "2611.19446", "url": "https://arxiv.org/abs/2611.19446", "date": "2026-12", "venue": "NeurIPS" },
   { "model": "xlstm", "type": "paper", "icon": "paper", "title": "Kronecker Delta Rule for Long Context Linear Attention", "meta": "Hartl et al. · preprint 2026", "tag": "2610.26834", "url": "https://arxiv.org/abs/2610.26834", "date": "2026-10", "venue": "preprint" },
   { "model": "xlstm", "type": "paper", "icon": "paper", "title": "Effective Distillation to Hybrid xLSTM Architectures", "meta": "Hauzenberger et al. · ICML 2026", "tag": "2603.15590", "url": "https://arxiv.org/abs/2603.15590", "date": "2026-07", "venue": "ICML" },
-  { "model": "xlstm", "type": "paper", "icon": "paper", "title": "KVpop — Key-Value Cache Compression with Predictive Online Pruning", "meta": "Hauzenberger et al. · preprint 2026", "tag": "2607.05061", "url": "https://arxiv.org/abs/2607.05061", "date": "2026-07", "venue": "preprint" },
-  { "model": "xlstm", "type": "paper", "icon": "paper", "title": "On Subquadratic Architectures: From Applications to Principles", "meta": "Hartl et al. · preprint 2026", "tag": "2606.12364", "url": "https://arxiv.org/abs/2606.12364", "date": "2026-06", "venue": "preprint" },
+  { "model": "xlstm", "type": "paper", "icon": "paper", "title": "KVpop — Key-Value Cache Compression with Predictive Online Pruning", "meta": "Hauzenberger et al. · ICLR 2026 Workshop (TTU)", "tag": "2607.05061", "date": "2026-04", "venue": "ICLR",
+    "links": [
+      { "tag": "ICLR TTU", "url": "https://iclr.cc/virtual/2026/10020249" },
+      { "tag": "2607.05061", "url": "https://arxiv.org/abs/2607.05061" }
+    ]
+  },
+  { "model": "xlstm", "type": "paper", "icon": "paper", "title": "On Subquadratic Architectures: From Applications to Principles", "meta": "Hartl et al. · NeurIPS 2026 (WiML poster)", "tag": "2606.12364", "date": "2026-12", "venue": "NeurIPS",
+    "links": [
+      { "tag": "NeurIPS WiML", "url": "https://neurips.cc/virtual/2026/179391" },
+      { "tag": "2606.12364", "url": "https://arxiv.org/abs/2606.12364" }
+    ]
+  },
   { "model": "xlstm", "type": "paper", "icon": "paper", "title": "Accelerating LLM Inference via Vector Index Based Output Embeddings", "meta": "Loretz et al. · ICML 2026 Workshop", "tag": "2608.27460", "url": "https://arxiv.org/abs/2608.27460", "date": "2026-06", "venue": "ICML" },
   { "model": "xlstm", "type": "paper", "icon": "paper", "title": "xLSTM Scaling Laws: Competitive Performance with Linear Time-Complexity", "meta": "Beck et al. · ICLR 2026", "tag": "2510.02228", "url": "https://arxiv.org/abs/2510.02228", "date": "2026-04", "venue": "ICLR" },
   { "model": "xlstm", "type": "paper", "icon": "paper", "title": "pLSTM: parallelizable Linear Source Transition Mark networks", "meta": "Pöppel et al. · NeurIPS 2025", "tag": "2506.11997", "url": "https://arxiv.org/abs/2506.11997", "date": "2025-12", "venue": "NeurIPS" },

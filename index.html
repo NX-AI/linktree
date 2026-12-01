@@ -1067,6 +1067,7 @@
         <div class="entry-title">${item.title}</div>
         <div class="entry-meta">${item.venue ? venueBadge(item.venue) : ""}<span class="entry-meta-text">${item.meta || ""}</span></div>
       </div>
+      ${statEl(item)}
       <div class="entry-links">${linkPills}</div>
     `;
     return div;
@@ -1146,7 +1147,7 @@
       g.items.forEach(item => {
         const a = document.createElement("a");
         a.className = "tl-card";
-        a.href = item.url;
+        a.href = item.url || item.links[0].url;
         a.target = "_blank";
         a.rel = "noopener noreferrer";
         a.innerHTML = `<div class="tl-card-body">${timelineCardBody(item)}</div>`;
@@ -1224,7 +1225,7 @@
       g.items.forEach((item, j) => {
         const a = document.createElement("a");
         a.className = "tl-h-card";
-        a.href = item.url;
+        a.href = item.url || item.links[0].url;
         a.target = "_blank";
         a.rel = "noopener noreferrer";
         a.title = item.title;
@@ -1344,14 +1345,14 @@
      ================================================================= */
   function injectJsonLd(links){
     const itemListElement = links
-      .filter(l => l.type === "paper" && l.url)
+      .filter(l => l.type === "paper" && (l.url || l.links))
       .map((l, i) => ({
         "@type": "ListItem",
         "position": i + 1,
         "item": {
           "@type": "ScholarlyArticle",
           "name": l.title,
-          "url": l.url,
+          "url": l.url || l.links[0].url,
           ...(l.meta ? { "description": l.meta } : {})
         }
       }));

@@ -65,3 +65,16 @@ The Industrial AI Podcast banner under the header (Spotify, YouTube, Apple Podca
 ## Download counts
 
 Entries with an `"hf": "NX-AI/TiRex"` (Hugging Face repo) or `"pypi": "tirex-ts"` (PyPI package) field show an all-time download count (`↓ 3.8M`) next to the tag pill. Entries with the `github` icon also show their GitHub star count (`★ 1.2k`), read from the repo in their `url`, and `hf` entries show Hugging Face likes (`♥ 100`). Stars and likes only appear at 100 or more (`MIN_SOCIAL` in `index.html`); `stats.json` keeps all values. Numbers come from `stats.json`, which `.github/workflows/update-stats.yml` refreshes weekly (Monday mornings) via `scripts/update_stats.py` (Hugging Face API, the public ClickHouse PyPI dataset for PyPI — the same source as https://nx-ai.github.io — and the GitHub API for stars). Run the script by hand with `python3 scripts/update_stats.py`, or trigger the workflow from the Actions tab. Entries without those fields, such as collections, show no number.
+
+## Citation counts
+
+Paper entries show their citation count (quote icon, `“ 768`) from [Semantic Scholar](https://www.semanticscholar.org), looked up by the arXiv ID in their `tag`. Counts appear at 5 or more (`MIN_CITATIONS` in `index.html`). They are refreshed monthly, on the 1st, by the same workflow (`update_stats.py --citations`); the weekly run keeps the last values. To refresh by hand, run `python3 scripts/update_stats.py --citations`, or start the workflow from the Actions tab with "Also refresh paper citation counts" ticked.
+
+Counts always cover every version of a paper, so they don't understate it:
+
+- Semantic Scholar usually merges the arXiv preprint and the conference paper into one record, whose count already includes both.
+- When it keeps a version apart (a renamed paper, or a workshop paper later republished under a new arXiv ID), list the other records in the entry's `cites_also` field, for example `"cites_also": ["DOI:10.1234/abcd", "arXiv:2701.00001", "CorpusId:123456"]`. The script then counts distinct citing papers across all records, so a paper that cites two versions counts once.
+- A count never goes down: if a lookup fails or comes back lower, the previous value stays.
+- The monthly run logs `warning: possible split record ...` when it finds another record with the same title. Check it and add it to `cites_also` if it's the same paper.
+
+The keyless Semantic Scholar API is shared and often rate-limited, so the monthly run retries patiently and can take a while. An optional API key (request at https://www.semanticscholar.org/product/api, store as the `S2_API_KEY` repository secret) makes it faster; without one, everything still works.

@@ -2,8 +2,14 @@ name: Update download stats
 
 on:
   schedule:
-    - cron: "17 5 * * 1"   # Mondays, 05:17 UTC
+    - cron: "17 5 * * 1"   # Mondays, 05:17 UTC: downloads, stars, likes
+    - cron: "41 3 1 * *"   # 1st of each month, 03:41 UTC: also paper citations
   workflow_dispatch:
+    inputs:
+      citations:
+        description: "Also refresh paper citation counts (Semantic Scholar, can take a while)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -11,11 +17,20 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 120   # the keyless Semantic Scholar API is slow to answer when busy
     steps:
       - uses: actions/checkout@v7
-      - run: python3 scripts/update_stats.py
+      - run: |
+          if [ "$SCHEDULE" = "41 3 1 * *" ] || [ "$CITATIONS" = "true" ]; then
+            python3 scripts/update_stats.py --citations
+          else
+            python3 scripts/update_stats.py
+          fi
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          S2_API_KEY: ${{ secrets.S2_API_KEY }}   # optional; empty when the secret is not set
+          SCHEDULE: ${{ github.event.schedule }}
+          CITATIONS: ${{ inputs.citations }}
       - name: Commit if changed
         run: |
           if [ -n "$(git status --porcelain stats.json)" ]; then
@@ -23,5 +38,6 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add stats.json
             git commit -m "Update download stats"
+            git pull --rebase
             git push
           fi

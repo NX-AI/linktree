@@ -1134,7 +1134,8 @@
   function renderTimelineVertical(container, groups){
     const wrap = document.createElement("div");
     wrap.className = "tl-vertical";
-    groups.forEach(g => {
+    // Newest month at the top; the horizontal view keeps oldest-to-newest, left to right.
+    [...groups].reverse().forEach(g => {
       const row = document.createElement("div");
       row.className = "tl-v-group";
       row.innerHTML = `

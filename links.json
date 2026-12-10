@@ -21,7 +21,7 @@
       { "tag": "2607.05061", "url": "https://arxiv.org/abs/2607.05061" }
     ]
   },
-  { "model": "xlstm", "type": "paper", "icon": "paper", "title": "On Subquadratic Architectures: From Applications to Principles", "meta": "Hartl et al. · NeurIPS 2026 (WiML poster)", "tag": "2606.12364", "date": "2026-12", "venue": "NeurIPS",
+  { "model": "xlstm", "type": "paper", "icon": "paper", "title": "On Subquadratic Architectures: From Applications to Principles", "meta": "Hartl et al. · NeurIPS 2026 (WiML)", "tag": "2606.12364", "date": "2026-12", "venue": "NeurIPS",
     "links": [
       { "tag": "NeurIPS WiML", "url": "https://neurips.cc/virtual/2026/179391" },
       { "tag": "2606.12364", "url": "https://arxiv.org/abs/2606.12364" }

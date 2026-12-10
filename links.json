@@ -1,11 +1,18 @@
 [
-  { "model": "xlstm", "type": "paper", "icon": "paper", "title": "Capability Retention under Post-Training Linearization of Small Language Models", "meta": "Hartl et al. · NeurIPS 2026 Workshop (SLM-Agents)", "date": "2026-12", "venue": "NeurIPS",
+  { "model": "xlstm", "type": "paper", "icon": "paper", "title": "Capability Retention under Post-Training Linearization of Small Language Models", "meta": "Hartl et al. · NeurIPS 2026 Workshops (SLM-Agents, LIGHT)", "date": "2026-12", "venue": "NeurIPS",
     "links": [
       { "tag": "NeurIPS SLM-Agents", "url": "https://neurips.cc/virtual/2026/loc/paris/171171" },
+      { "tag": "NeurIPS LIGHT", "url": "https://neurips.cc/virtual/2026/160514" },
       { "tag": "OpenReview", "url": "https://openreview.net/forum?id=sM5teckKt2" }
     ]
   },
-  { "model": "xlstm", "type": "paper", "icon": "paper", "title": "Architectures and KV Replay for Depth-Recurrent Language Models", "meta": "Licakova et al. · NeurIPS 2026 Workshop", "tag": "2611.19446", "url": "https://arxiv.org/abs/2611.19446", "date": "2026-12", "venue": "NeurIPS" },
+  { "model": "xlstm", "type": "paper", "icon": "paper", "title": "Architectures and KV Replay for Depth-Recurrent Language Models", "meta": "Licakova et al. · NeurIPS 2026 Workshop (LIGHT) and NewInML", "tag": "2611.19446", "date": "2026-12", "venue": "NeurIPS",
+    "links": [
+      { "tag": "2611.19446", "url": "https://arxiv.org/abs/2611.19446" },
+      { "tag": "NeurIPS LIGHT", "url": "https://neurips.cc/virtual/2026/160494" },
+      { "tag": "NeurIPS NewInML", "url": "https://neurips.cc/virtual/2026/loc/paris/179998" }
+    ]
+  },
   { "model": "xlstm", "type": "paper", "icon": "paper", "title": "Kronecker Delta Rule for Long Context Linear Attention", "meta": "Hartl et al. · preprint 2026", "tag": "2610.26834", "url": "https://arxiv.org/abs/2610.26834", "date": "2026-10", "venue": "preprint" },
   { "model": "xlstm", "type": "paper", "icon": "paper", "title": "Effective Distillation to Hybrid xLSTM Architectures", "meta": "Hauzenberger et al. · ICML 2026", "tag": "2603.15590", "url": "https://arxiv.org/abs/2603.15590", "date": "2026-07", "venue": "ICML" },
   { "model": "xlstm", "type": "paper", "icon": "paper", "title": "KVpop — Key-Value Cache Compression with Predictive Online Pruning", "meta": "Hauzenberger et al. · ICLR 2026 Workshop (TTU)", "tag": "2607.05061", "date": "2026-04", "venue": "ICLR",
@@ -37,12 +44,28 @@
   { "model": "tirex", "type": "model", "icon": "huggingface", "title": "TiRex-2", "meta": "NX-AI/TiRex-2", "tag": "Model", "url": "https://huggingface.co/NX-AI/TiRex-2", "hf": "NX-AI/TiRex-2" },
   { "model": "tirex", "type": "paper", "icon": "paper", "title": "Nonlinear RNNs as a Compute Shortcut for Time Series Foundation Models", "meta": "Zólyomi et al. · ICML 2026 Workshop", "tag": "ICML 2026", "url": "https://icml.cc/virtual/2026/71453", "date": "2026-07", "venue": "ICML" },
   { "model": "tirex", "type": "paper", "icon": "paper", "title": "TiRex-2: Generalizing TiRex to Multivariate Data and Streaming", "meta": "Podest et al. · NeurIPS 2026 (oral)", "tag": "2607.01204", "url": "https://arxiv.org/abs/2607.01204", "date": "2026-09", "venue": "NeurIPS" },
-  { "model": "tirex", "type": "paper", "icon": "paper", "title": "The Unused Input: The Initial State as a Conditioning Interface for Recurrent TSFMs", "meta": "Voggenberger et al. · NeurIPS 2026 Workshop", "tag": "2611.14357", "url": "https://arxiv.org/abs/2611.14357", "date": "2026-12", "venue": "NeurIPS" },
-  { "model": "tirex", "type": "paper", "icon": "paper", "title": "Time Series Foundation Models on the Edge", "meta": "Pichler et al. · NeurIPS 2026 Workshop", "tag": "2611.30404", "url": "https://arxiv.org/abs/2611.30404", "date": "2026-12", "venue": "NeurIPS" },
+  { "model": "tirex", "type": "paper", "icon": "paper", "title": "The Unused Input: The Initial State as a Conditioning Interface for Recurrent TSFMs", "meta": "Voggenberger et al. · NeurIPS 2026 Workshop (FMTS)", "tag": "2611.14357", "date": "2026-12", "venue": "NeurIPS",
+    "links": [
+      { "tag": "2611.14357", "url": "https://arxiv.org/abs/2611.14357" },
+      { "tag": "NeurIPS FMTS", "url": "https://neurips.cc/virtual/2026/loc/sydney/175159" }
+    ]
+  },
+  { "model": "tirex", "type": "paper", "icon": "paper", "title": "Time Series Foundation Models on the Edge", "meta": "Pichler et al. · NeurIPS 2026 Workshop (TS-LIMITS)", "tag": "2611.30404", "date": "2026-12", "venue": "NeurIPS",
+    "links": [
+      { "tag": "2611.30404", "url": "https://arxiv.org/abs/2611.30404" },
+      { "tag": "NeurIPS TS-LIMITS", "url": "https://neurips.cc/virtual/2026/loc/paris/162161" }
+    ]
+  },
   { "model": "tirex", "type": "paper", "icon": "paper", "title": "Covariates Without Retraining: Efficient Conditioning of Time Series Foundation Models", "meta": "Bürger et al. · NeurIPS 2026 Workshop (TS-LIMITS)", "date": "2026-12", "venue": "NeurIPS",
     "links": [
       { "tag": "NeurIPS TS-LIMITS", "url": "https://neurips.cc/virtual/2026/loc/paris/162169" },
       { "tag": "OpenReview", "url": "https://openreview.net/forum?id=Dg6ybRUsjn" }
+    ]
+  },
+  { "model": "tirex", "type": "paper", "icon": "paper", "title": "Depth-Adjustable Time-Series Foundation Models", "meta": "Zólyomi et al. · NeurIPS 2026 Workshop (TS-LIMITS)", "date": "2026-12", "venue": "NeurIPS",
+    "links": [
+      { "tag": "NeurIPS TS-LIMITS", "url": "https://neurips.cc/virtual/2026/162115" },
+      { "tag": "OpenReview", "url": "https://openreview.net/forum?id=ubEokwEAMq" }
     ]
   },
   { "model": "tirex", "type": "code", "icon": "book", "title": "TiRex-2 documentation", "meta": "Read the Docs", "tag": "Docs", "url": "https://nx-ai.github.io/tirex-2/" },

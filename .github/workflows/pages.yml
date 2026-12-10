@@ -31,6 +31,10 @@ jobs:
           node-version: "24"
           cache: npm
       - run: npm ci
+        # onnxruntime-node would download CUDA 12 binaries from NuGet on linux/x64; the search
+        # build runs on CPU (bundled binaries), so skip that download (it timed out on 2026-12-10).
+        env:
+          ONNXRUNTIME_NODE_INSTALL: skip
       - name: Check search contracts
         run: node --test search/tests/*.test.mjs
       - uses: actions/cache@v6

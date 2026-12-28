@@ -1,13 +1,13 @@
 {
   "hf": {
-    "NX-AI/TiRex": 4006513,
-    "NX-AI/TiRex-2": 25446,
-    "NX-AI/xLSTM-7b": 184876
+    "NX-AI/TiRex": 4018092,
+    "NX-AI/TiRex-2": 25793,
+    "NX-AI/xLSTM-7b": 185398
   },
   "pypi": {
-    "tirex-2": 92358,
-    "tirex-ts": 123813,
-    "xlstm": 390367
+    "tirex-2": 102493,
+    "tirex-ts": 128862,
+    "xlstm": 395588
   },
   "hf_likes": {
     "NX-AI/TiRex": 102,
@@ -15,11 +15,11 @@
     "NX-AI/xLSTM-7b": 125
   },
   "github": {
-    "NX-AI/KronLSTM": 66,
-    "NX-AI/tirex": 317,
-    "NX-AI/tirex-2": 179,
+    "NX-AI/KronLSTM": 67,
+    "NX-AI/tirex": 318,
+    "NX-AI/tirex-2": 180,
     "NX-AI/vision-lstm": 489,
-    "NX-AI/xlstm": 2223,
+    "NX-AI/xlstm": 2222,
     "NX-AI/xlstm-jax": 105,
     "ml-jku/Chem-xLSTM": 13,
     "ml-jku/DNA-xLSTM": 16,
@@ -46,5 +46,5 @@
     "2410.22391": 19
   },
   "citations_updated": "2026-12-01",
-  "updated": "2026-12-21"
+  "updated": "2026-12-28"
 }
